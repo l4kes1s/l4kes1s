@@ -32,13 +32,6 @@
 
 ###
 
-<div>
-<h2 data-importer="text" align="right">⠀me0w⠀</h2>
-</div>
-###
-
-
-
 <br clear="both">
 
 <picture data-importer="pacman">
